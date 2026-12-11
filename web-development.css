@@ -1,0 +1,369 @@
+/* ==========================================
+   WEB DEVELOPMENT PAGE — DARK EDITORIAL
+   MATCHING ABOUT PAGE TYPOGRAPHY
+========================================== */
+
+.webdev-page {
+    background: #090909;
+    color: #F2F0EB;
+    font-family: "DM Sans", sans-serif;
+}
+
+.webdev-page *,
+.webdev-page *::before,
+.webdev-page *::after {
+    box-sizing: border-box;
+}
+
+/* TYPOGRAPHY */
+
+.webdev-page h1,
+.webdev-page h2,
+.webdev-page h3,
+.webdev-page p,
+.webdev-page a {
+    font-family: "DM Sans", sans-serif;
+}
+
+.webdev-topline,
+.webdev-intro-bottom span,
+.web-list-heading,
+.web-number,
+.web-project-type,
+.web-project-link,
+.toolkit-heading,
+.toolkit-grid span,
+.webdev-footer {
+    font-family: "DM Mono", monospace;
+}
+
+
+.webdev-page .mint-dot {
+    display: inline-block;
+    width: 0.13em;
+    height: 0.13em;
+    min-width: 5px;
+    min-height: 5px;
+    margin-left: 0.06em;
+    border-radius: 50%;
+    background: #A8E6CF;
+    color: transparent;
+    font-size: inherit;
+    vertical-align: baseline;
+    position: relative;
+    top: 0.7em;
+}
+
+
+/* INTRO */
+
+.webdev-intro {
+    max-width: 1400px;
+    margin: auto;
+    padding: 110px 6% 85px;
+}
+
+.webdev-topline {
+    display: flex;
+    justify-content: space-between;
+    color: #888;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.webdev-intro h1 {
+    font-family: "DM Sans", sans-serif;
+    font-size: clamp(55px, 10vw, 130px);
+    line-height: 0.95;
+    letter-spacing: -7px;
+    margin: 90px 0 35px;
+    font-weight: 500;
+}
+
+.webdev-intro h1 span:not(.mint-dot),
+.webdev-toolkit h2 span:not(.mint-dot) {
+    color: #A8E6CF;
+}
+
+.webdev-intro-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 30px;
+    border-top: 1px solid #333;
+    padding-top: 22px;
+}
+
+.webdev-intro-bottom p {
+    max-width: 430px;
+    color: #AAA;
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.webdev-intro-bottom span {
+    color: #888;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* PROJECT LIST */
+
+.web-project-list {
+    max-width: 1400px;
+    margin: auto;
+    padding: 0 6% 120px;
+}
+
+.web-list-heading {
+    display: grid;
+    grid-template-columns: 60px 1fr 220px 100px;
+    gap: 20px;
+    padding: 15px 0;
+    color: #777;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    border-bottom: 1px solid #444;
+}
+
+.web-project {
+    position: relative;
+    display: grid;
+    grid-template-columns: 60px 1fr 220px 100px;
+    align-items: center;
+    gap: 20px;
+    min-height: 125px;
+    color: #F2F0EB;
+    text-decoration: none;
+    border-bottom: 1px solid #333;
+    transition: padding 0.3s ease, background 0.3s ease;
+}
+
+.web-project:hover {
+    padding-left: 12px;
+    background: #111;
+}
+
+.web-number {
+    color: #A8E6CF;
+    font-size: 11px;
+}
+
+.web-project-name h2 {
+    font-family: "DM Sans", sans-serif;
+    font-size: clamp(20px, 3vw, 34px);
+    font-weight: 500;
+    letter-spacing: -1px;
+    margin: 0 0 8px;
+    transition: color 0.3s ease;
+}
+
+.web-project:hover .web-project-name h2 {
+    color: #A8E6CF;
+}
+
+.web-project-name span,
+.web-project-type,
+.web-project-link {
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.web-project-name span,
+.web-project-type {
+    color: #777;
+}
+
+.web-project-link {
+    color: #A8E6CF;
+    text-align: right;
+}
+
+/* PROJECT PREVIEW */
+
+.web-preview {
+    position: absolute;
+    z-index: 5;
+    top: 50%;
+    right: 125px;
+    width: 390px;
+    height: 245px;
+    overflow: hidden;
+    background: #151515;
+    border: 1px solid #555;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, .55);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-42%) translateX(12px);
+    transition: opacity .25s ease, transform .25s ease, visibility .25s;
+    pointer-events: none;
+}
+
+.web-preview iframe {
+    width: 1280px;
+    height: 800px;
+    border: 0;
+    transform: scale(.3);
+    transform-origin: top left;
+    pointer-events: none;
+}
+
+.web-project:hover .web-preview {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(-42%) translateX(0);
+}
+
+/* TOOLKIT */
+
+.webdev-toolkit {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 75px 6% 110px;
+    border-top: 1px solid #333;
+}
+
+.toolkit-heading {
+    display: flex;
+    justify-content: space-between;
+    color: #888;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.webdev-toolkit h2 {
+    font-family: "DM Sans", sans-serif;
+    font-size: clamp(45px, 7vw, 90px);
+    line-height: .95;
+    letter-spacing: -4px;
+    font-weight: 500;
+    margin: 65px 0;
+}
+
+.toolkit-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid #444;
+}
+
+.toolkit-grid>div {
+    padding: 25px 15px 0 0;
+}
+
+.toolkit-grid span {
+    color: #A8E6CF;
+    font-size: 10px;
+}
+
+.toolkit-grid h3 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    margin: 22px 0 12px;
+}
+
+.toolkit-grid p {
+    color: #888;
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* FOOTER */
+
+.webdev-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 25px 6%;
+    border-top: 1px solid #333;
+    color: #777;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.webdev-footer a {
+    color: #A8E6CF;
+    text-decoration: none;
+    transition: color .3s ease;
+}
+
+.webdev-footer a:hover {
+    color: #F2F0EB;
+}
+
+/* TABLET */
+
+@media (max-width: 800px) {
+
+    .web-project,
+    .web-list-heading {
+        grid-template-columns: 35px 1fr 85px;
+    }
+
+    .web-project-type,
+    .web-list-heading span:nth-child(3) {
+        display: none;
+    }
+
+    .web-preview {
+        display: none;
+    }
+
+    .toolkit-grid {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 35px;
+    }
+
+    .webdev-intro h1 {
+        letter-spacing: -4px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+
+    .webdev-intro {
+        padding-top: 85px;
+    }
+
+    .webdev-intro h1 {
+        letter-spacing: -3px;
+        margin-top: 65px;
+    }
+
+    .webdev-topline,
+    .webdev-intro-bottom,
+    .webdev-footer {
+        flex-wrap: wrap;
+    }
+
+    .webdev-intro-bottom {
+        align-items: flex-start;
+    }
+
+    .web-project {
+        min-height: 105px;
+    }
+
+    .web-project-name h2 {
+        font-size: 20px;
+    }
+
+    .web-project-name span,
+    .web-project-link {
+        font-size: 8px;
+    }
+
+    .webdev-toolkit h2 {
+        letter-spacing: -2px;
+    }
+
+    .toolkit-grid {
+        grid-template-columns: 1fr 1fr;
+        column-gap: 20px;
+    }
+}

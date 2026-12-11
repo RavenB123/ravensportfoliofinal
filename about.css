@@ -1,0 +1,323 @@
+/* =================================
+   ABOUT PAGE — DARK EDITORIAL
+================================= */
+
+html,
+body.about-page {
+    background: #090909 !important;
+    color: #F2F0EB !important;
+    margin: 0;
+    min-height: 100%;
+}
+
+.about-page *,
+.about-page *::before,
+.about-page *::after {
+    box-sizing: border-box;
+}
+
+.about-page main,
+.about-page section,
+.about-page header,
+.about-page footer,
+.about-page div {
+    background-color: transparent;
+}
+
+.about-page {
+    font-family: "DM Sans", sans-serif;
+}
+
+/* HEADER */
+
+.about-page .project-header {
+    background: #090909 !important;
+    padding: 22px 6%;
+    border-bottom: 1px solid #292929;
+}
+
+.about-page .back-link,
+.about-page .project-logo {
+    color: #F2F0EB;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.about-page .back-link:hover,
+.about-page .project-logo:hover {
+    color: #A8E6CF;
+}
+
+/* INTRO */
+
+.about-hero {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 75px 6% 85px;
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.about-eyebrow,
+.about-section-label,
+.about-portrait>span {
+    font-family: "DM Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 1.2px;
+    color: #888;
+}
+
+.about-heading h1 {
+    color: #F2F0EB;
+    font-size: clamp(50px, 6.5vw, 85px);
+    line-height: .98;
+    letter-spacing: -4px;
+    font-weight: 500;
+    margin: 35px 0 30px;
+}
+
+.about-page em {
+    color: #A8E6CF;
+    font-family: "Playfair Display", serif;
+    font-weight: 400;
+}
+
+.about-intro {
+    max-width: 530px;
+}
+
+.about-intro p {
+    color: #999;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0 0 15px;
+}
+
+.about-intro .about-lead {
+    color: #F2F0EB;
+    font-size: 18px;
+    line-height: 1.65;
+}
+
+/* PORTRAIT */
+
+.about-portrait {
+    width: 100%;
+    max-width: 430px;
+    justify-self: end;
+}
+
+.about-portrait img {
+    display: block;
+    width: 100%;
+    max-height: 560px;
+    object-fit: cover;
+}
+
+.about-portrait>span {
+    display: block;
+    margin-top: 12px;
+}
+
+/* CONTENT SECTIONS */
+
+.about-section {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 50px 6%;
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 45px;
+    border-top: 1px solid #292929;
+}
+
+.about-section-label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.about-section-label span:first-child,
+.about-specialties span {
+    color: #A8E6CF;
+}
+
+.about-section-content h2 {
+    color: #F2F0EB;
+    font-size: clamp(34px, 4vw, 55px);
+    line-height: 1;
+    letter-spacing: -2px;
+    font-weight: 500;
+    margin: 0 0 25px;
+}
+
+.about-section-content>p {
+    max-width: 650px;
+    color: #999;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0 0 15px;
+}
+
+/* SPECIALTIES */
+
+.about-specialties {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px 40px;
+}
+
+.about-specialties>div {
+    border-top: 1px solid #333;
+    padding-top: 18px;
+}
+
+.about-specialties span {
+    font-family: "DM Mono", monospace;
+    font-size: 11px;
+}
+
+.about-specialties h3 {
+    color: #F2F0EB;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 13px 0 8px;
+}
+
+.about-specialties p {
+    color: #888;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* TOOLS */
+
+.about-tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.about-tools span {
+    background: transparent !important;
+    border: 1px solid #383838;
+    padding: 10px 14px;
+    font-family: "DM Mono", monospace;
+    font-size: 10px;
+    letter-spacing: .8px;
+    color: #BBB;
+    transition: border-color .3s ease, color .3s ease;
+}
+
+.about-tools span:hover {
+    border-color: #A8E6CF;
+    color: #A8E6CF;
+}
+
+/* CONTACT */
+
+.about-contact {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 65px 6% 80px;
+    border-top: 1px solid #292929;
+}
+
+.about-contact>p {
+    color: #888;
+    font-family: "DM Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.about-contact h2 {
+    color: #F2F0EB;
+    font-size: clamp(40px, 6vw, 75px);
+    line-height: 1;
+    letter-spacing: -3px;
+    font-weight: 500;
+    margin: 25px 0;
+}
+
+.about-contact>a {
+    display: inline-block;
+    color: #A8E6CF;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #A8E6CF;
+    font-family: "DM Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: color .3s ease, border-color .3s ease;
+}
+
+.about-contact>a:hover {
+    color: #F2F0EB;
+    border-color: #F2F0EB;
+}
+
+/* FOOTER */
+
+.about-page .webdev-footer {
+    background: #090909 !important;
+    border-top: 1px solid #292929;
+    padding: 25px 6%;
+    color: #777;
+}
+
+.about-page .webdev-footer a {
+    color: #A8E6CF;
+    text-decoration: none;
+    transition: color .3s ease;
+}
+
+.about-page .webdev-footer a:hover {
+    color: #F2F0EB;
+}
+
+/* TABLET */
+
+@media (max-width: 800px) {
+
+    .about-hero {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding-top: 60px;
+    }
+
+    .about-portrait {
+        justify-self: start;
+        max-width: 500px;
+    }
+
+    .about-section {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+
+    .about-heading h1 {
+        letter-spacing: -2px;
+    }
+
+    .about-specialties {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .about-section {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .about-contact h2 {
+        letter-spacing: -2px;
+    }
+}

@@ -1,0 +1,404 @@
+/* =========================================
+   POSTERS — PROJECT PAGE
+   MATCHING THE OTHER CASE STUDIES
+========================================= */
+
+.posters-page {
+    min-height: 100vh;
+    margin: 0;
+    background: #101210 !important;
+    color: #F2F1EC !important;
+    font-family: "DM Sans", sans-serif;
+}
+
+/* NAVIGATION */
+
+.posters-page .navigation {
+    height: 90px;
+    padding: 0 7%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #000000 !important;
+    border-bottom: 1px solid #30332F;
+}
+
+.posters-page .navigation .logo {
+    perspective: 1000px;
+}
+
+.posters-page .navigation .logo img {
+    display: block;
+    width: 110px;
+    height: auto;
+    max-height: 75px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+    transform-style: preserve-3d;
+    transform-origin: center;
+    animation: postersLogoSpin 20s linear infinite;
+    backface-visibility: visible;
+}
+
+@keyframes postersLogoSpin {
+    from {
+        transform: rotateY(0deg);
+    }
+
+    to {
+        transform: rotateY(360deg);
+    }
+}
+
+.posters-page .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.posters-page .nav-links a {
+    color: #F2F1EC !important;
+    font-family: "DM Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.posters-page .nav-links a:hover {
+    color: #A4AAA2 !important;
+}
+
+
+/* PROJECT INTRODUCTION */
+
+.posters-intro {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 7% 100px;
+    box-sizing: border-box;
+    background: #101210 !important;
+}
+
+.posters-topline {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 35px 0 28px;
+    border-bottom: 1px solid #30332F;
+    color: #929891;
+    font-family: "DM Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.posters-topline a {
+    color: #F2F1EC;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.posters-topline a:hover {
+    color: #A4AAA2;
+}
+
+.posters-heading {
+    max-width: 950px;
+    padding: 100px 0 75px;
+}
+
+.posters-eyebrow {
+    margin-bottom: 28px;
+    color: #A4AAA2;
+    font-family: "DM Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.posters-heading h1 {
+    margin: 0 0 35px;
+    color: #F2F1EC;
+    font-size: clamp(75px, 12vw, 160px);
+    font-weight: 600;
+    line-height: 0.95;
+    letter-spacing: -0.09em;
+}
+
+.posters-heading h1 span {
+    color: #F2F1EC;
+}
+
+.posters-description {
+    max-width: 550px;
+    margin: 0;
+    color: #A4AAA2;
+    font-size: clamp(17px, 2vw, 22px);
+    line-height: 1.7;
+}
+
+
+/* PROJECT DETAILS */
+
+.posters-meta {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+    padding: 25px 0 30px;
+    border-top: 1px solid #30332F;
+    border-bottom: 1px solid #30332F;
+}
+
+.posters-meta span {
+    color: #858C85;
+    font-family: "DM Mono", monospace;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.posters-meta p {
+    margin: 12px 0 0;
+    color: #F2F1EC;
+    font-size: 13px;
+}
+
+
+/* POSTER GALLERY */
+
+.poster-gallery {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 7% 30px;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 75px 30px;
+    align-items: start;
+    background: #101210 !important;
+}
+
+.poster-item {
+    min-width: 0;
+    margin: 0;
+}
+
+.poster-item img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    cursor: zoom-in;
+    transition: opacity 0.3s ease;
+}
+
+.poster-item img:hover {
+    opacity: 0.88;
+}
+
+.poster-item figcaption {
+    display: flex;
+    align-items: baseline;
+    gap: 15px;
+    margin-top: 17px;
+    color: #A4AAA2;
+    font-family: "DM Mono", monospace;
+    font-size: 9px;
+    letter-spacing: 1px;
+    line-height: 1.6;
+}
+
+.poster-item figcaption span {
+    color: #F2F1EC;
+}
+
+
+/* THANK YOU SECTION */
+
+.posters-page .case-end {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 120px 0 0;
+    padding: 85px 7% 100px;
+    background: #101210 !important;
+    border-top: 1px solid #30332F;
+    text-align: left;
+}
+
+.posters-page .case-end .section-index {
+    margin: 0 0 28px;
+    color: #A4AAA2;
+    font-family: "DM Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.posters-page .case-end h2 {
+    margin: 0 0 38px;
+    color: #F2F1EC;
+    font-size: clamp(65px, 11vw, 145px);
+    font-weight: 500;
+    line-height: 0.95;
+    letter-spacing: -0.085em;
+}
+
+.posters-page .case-end h2 span {
+    color: #F2F1EC;
+}
+
+.posters-page .case-end a {
+    display: inline-block;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #A4AAA2;
+    color: #F2F1EC;
+    font-family: "DM Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.posters-page .case-end a:hover {
+    color: #A4AAA2;
+}
+
+
+/* FOOTER — THREE ITEMS IN ONE ROW */
+
+.posters-page footer.case-footer {
+    position: relative !important;
+    clear: both;
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    gap: 20px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    margin: 0 !important;
+    padding: 28px 7% !important;
+    background: #000000 !important;
+    border-top: 1px solid #30332F !important;
+    color: #A4AAA2 !important;
+}
+
+.posters-page footer.case-footer p,
+.posters-page footer.case-footer a {
+    display: block !important;
+    flex: 0 1 auto !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #A4AAA2 !important;
+    font-family: "DM Mono", monospace !important;
+    font-size: 9px !important;
+    line-height: 1.6 !important;
+    letter-spacing: 0.7px !important;
+    white-space: nowrap;
+}
+
+.posters-page footer.case-footer a {
+    text-decoration: none !important;
+    transition: color 0.3s ease;
+}
+
+.posters-page footer.case-footer a:hover {
+    color: #F2F1EC !important;
+}
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .posters-page .navigation {
+        padding: 0 6%;
+    }
+
+    .posters-intro {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .poster-gallery {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .posters-meta {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: 30px;
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .posters-page .navigation {
+        height: 75px;
+        padding: 0 6%;
+    }
+
+    .posters-page .navigation .logo img {
+        width: 75px;
+    }
+
+    .posters-page .nav-links {
+        gap: 18px;
+    }
+
+    .posters-page .nav-links a {
+        font-size: 8px;
+    }
+
+    .posters-topline {
+        flex-direction: column;
+        align-items: flex-start;
+        font-size: 8px;
+    }
+
+    .posters-heading {
+        padding: 75px 0 60px;
+    }
+
+    .posters-heading h1 {
+        font-size: clamp(65px, 15vw, 100px);
+    }
+
+    .posters-meta {
+        margin-bottom: 20px;
+    }
+
+    .poster-gallery {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .posters-page .case-end {
+        margin-top: 75px;
+        padding: 65px 6% 75px;
+    }
+
+    .posters-page footer.case-footer {
+        flex-direction: column !important;
+        flex-wrap: wrap !important;
+        align-items: flex-start !important;
+        padding: 25px 6% !important;
+    }
+
+    .posters-page footer.case-footer p,
+    .posters-page footer.case-footer a {
+        white-space: normal;
+    }
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .posters-page .navigation .logo img {
+        animation: none;
+    }
+}

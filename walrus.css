@@ -1,0 +1,507 @@
+/* =====================================
+   WALRUS — DARK EDITORIAL CASE STUDY
+===================================== */
+
+.walrus-page {
+    --background: #101210;
+    --surface: #151815;
+    --nav: #000000;
+    --text: #F2F1EC;
+    --secondary: #A4AAA2;
+    --muted: #777D77;
+    --divider: #30332F;
+    --image-bg: #191D19;
+
+    background: var(--background) !important;
+    color: var(--text);
+    font-family: "DM Sans", sans-serif;
+}
+
+/* NAVIGATION */
+
+.walrus-page .navigation {
+    background: var(--nav) !important;
+    border-bottom: 1px solid #292929;
+}
+
+.walrus-page .navigation .logo {
+    perspective: 1000px;
+}
+
+.walrus-page .navigation .logo img {
+    filter: brightness(0) invert(1);
+    transform-style: preserve-3d;
+    transform-origin: center;
+    animation: walrusLogoSpin 20s linear infinite;
+    backface-visibility: visible;
+}
+
+@keyframes walrusLogoSpin {
+    from {
+        transform: rotateY(0deg);
+    }
+
+    to {
+        transform: rotateY(360deg);
+    }
+}
+
+.walrus-page .nav-links a {
+    color: var(--text);
+    transition: color 0.25s ease;
+}
+
+.walrus-page .nav-links a:hover {
+    color: var(--secondary);
+}
+
+/* MAIN PROJECT CONTAINER */
+
+.walrus-page .magazine-project {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 45px 7% 100px;
+}
+
+/* TOPLINE */
+
+.walrus-page .magazine-topline {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid var(--divider);
+    color: var(--secondary);
+    font-family: "DM Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.walrus-page .magazine-back {
+    color: var(--text);
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.walrus-page .magazine-back:hover {
+    color: var(--secondary);
+}
+
+/* PROJECT INTRODUCTION */
+
+.walrus-page .magazine-heading {
+    max-width: 900px;
+    padding: 100px 0 75px;
+}
+
+.walrus-page .magazine-heading .eyebrow {
+    color: var(--secondary);
+    font-family: "DM Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.walrus-page .magazine-heading h1 {
+    margin: 28px 0;
+    color: var(--text);
+    font-size: clamp(70px, 12vw, 160px);
+    font-weight: 500;
+    line-height: 0.95;
+    letter-spacing: -0.08em;
+}
+
+.walrus-page .magazine-heading h1 span {
+    color: var(--secondary);
+}
+
+.walrus-page .magazine-subtitle {
+    margin-bottom: 55px;
+    color: var(--secondary);
+    font-size: clamp(17px, 2vw, 23px);
+}
+
+/* PROJECT DETAILS */
+
+.walrus-page .magazine-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding-top: 24px;
+    border-top: 1px solid var(--divider);
+}
+
+.walrus-page .magazine-details span {
+    color: var(--secondary);
+    font-family: "DM Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.walrus-page .magazine-details p {
+    margin-top: 10px;
+    color: var(--text);
+    font-size: 14px;
+}
+
+/* MAGAZINE GALLERY */
+
+.walrus-page .magazine-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 55px 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: start;
+}
+
+.walrus-page .magazine-image {
+    position: relative;
+    width: 100%;
+    text-align: center;
+}
+
+.walrus-page .magazine-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+    background: var(--image-bg);
+    cursor: zoom-in;
+    transition: opacity 0.3s ease;
+}
+
+.walrus-page .magazine-image img:hover {
+    opacity: 0.88;
+}
+
+/* COVER */
+
+.walrus-page .magazine-gallery .cover-image {
+    grid-column: 1 / -1;
+    width: 100%;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.walrus-page .magazine-gallery .cover-image img {
+    width: auto;
+    max-width: 65%;
+    max-height: 1000px;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+/* CAPTIONS */
+
+.walrus-page .magazine-image .image-caption {
+    display: block;
+    margin-top: 15px;
+    color: var(--secondary);
+    font-family: "DM Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+/* PROJECT END */
+
+.walrus-page .magazine-end {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-top: 120px;
+    padding: 35px 0;
+    border-top: 1px solid var(--divider);
+    font-family: "DM Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.walrus-page .magazine-end p {
+    color: var(--secondary);
+}
+
+.walrus-page .magazine-end a {
+    color: var(--text);
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.walrus-page .magazine-end a:hover {
+    color: var(--secondary);
+}
+
+/* FOOTER */
+
+.walrus-page .footer {
+    background: var(--background);
+    border-top: 1px solid var(--divider);
+    color: var(--secondary);
+}
+
+.walrus-page .footer a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.walrus-page .footer a:hover {
+    color: var(--text);
+}
+
+/* IMAGE VIEWER */
+
+.walrus-page .image-lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    align-items: center;
+    justify-content: center;
+    padding: 65px;
+    background: rgba(5, 7, 5, 0.96);
+}
+
+.walrus-page .image-lightbox.active {
+    display: flex;
+}
+
+.walrus-page .lightbox-image {
+    max-width: 85%;
+    max-height: 85vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    cursor: default;
+}
+
+.walrus-page .image-lightbox button {
+    position: absolute;
+    z-index: 2;
+    padding: 12px;
+    border: 0;
+    background: transparent;
+    color: var(--text);
+    font-size: 34px;
+    cursor: pointer;
+    transition: color 0.25s ease;
+}
+
+.walrus-page .image-lightbox button:hover {
+    color: var(--secondary);
+}
+
+.walrus-page .lightbox-close {
+    top: 20px;
+    right: 28px;
+}
+
+.walrus-page .lightbox-prev {
+    left: 25px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.walrus-page .lightbox-next {
+    right: 25px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.walrus-page .lightbox-count {
+    position: absolute;
+    bottom: 22px;
+    color: var(--secondary);
+    font-family: "DM Mono", monospace;
+    font-size: 11px;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .walrus-page .magazine-project {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .walrus-page .magazine-heading {
+        padding-top: 75px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .walrus-page .magazine-project {
+        padding: 30px 6% 70px !important;
+    }
+
+    .walrus-page .magazine-topline {
+        font-size: 8px;
+    }
+
+    .walrus-page .magazine-heading {
+        padding: 75px 0 55px;
+    }
+
+    .walrus-page .magazine-heading h1 {
+        font-size: clamp(58px, 14vw, 90px);
+        letter-spacing: -0.07em;
+    }
+
+    .walrus-page .magazine-details {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .walrus-page .magazine-gallery {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .walrus-page .magazine-gallery .cover-image {
+        grid-column: 1;
+    }
+
+    .walrus-page .magazine-gallery .cover-image img {
+        max-width: 100%;
+    }
+
+    .walrus-page .magazine-end {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-top: 75px;
+    }
+
+    .walrus-page .image-lightbox {
+        padding: 20px;
+    }
+
+    .walrus-page .lightbox-image {
+        max-width: 100%;
+        max-height: 75vh;
+    }
+
+    .walrus-page .lightbox-prev {
+        left: 2px;
+    }
+
+    .walrus-page .lightbox-next {
+        right: 2px;
+    }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .walrus-page .navigation .logo img {
+        animation: none;
+    }
+}
+
+/* PROJECT END — THANK YOU */
+
+.case-end {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 120px;
+    padding: 85px 7% 100px;
+    border-top: 1px solid #30332F;
+    background: #101210;
+    text-align: left;
+}
+
+.case-end .section-index {
+    margin-bottom: 28px;
+    color: #A4AAA2;
+    font-family: "DM Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.case-end h2 {
+    margin: 0 0 38px;
+    color: #F2F1EC;
+    font-family: "DM Sans", sans-serif;
+    font-size: clamp(65px, 11vw, 145px);
+    font-weight: 500;
+    line-height: 0.95;
+    letter-spacing: -0.085em;
+}
+
+.case-end h2 span {
+    color: #F2F1EC;
+}
+
+.case-end a {
+    display: inline-block;
+    color: #F2F1EC;
+    font-family: "DM Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-decoration: none;
+    border-bottom: 1px solid #A4AAA2;
+    padding-bottom: 10px;
+    transition: color 0.3s ease;
+}
+
+.case-end a:hover {
+    color: #A4AAA2;
+}
+
+
+/* PROJECT FOOTER */
+
+.case-footer {
+    position: relative;
+    clear: both;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 28px 7%;
+    background: #000000;
+    border-top: 1px solid #30332F;
+    color: #A4AAA2;
+}
+
+.case-footer p,
+.case-footer a {
+    margin: 0;
+    color: #A4AAA2;
+    font-family: "DM Mono", monospace;
+    font-size: 9px;
+    letter-spacing: 0.7px;
+    line-height: 1.6;
+}
+
+.case-footer a {
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.case-footer a:hover {
+    color: #F2F1EC;
+}
+
+@media (max-width: 700px) {
+    .case-end {
+        margin-top: 75px;
+        padding: 65px 6% 75px;
+    }
+
+    .case-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px 6%;
+    }
+}

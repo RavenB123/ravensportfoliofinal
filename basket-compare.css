@@ -1,0 +1,442 @@
+/* =========================================
+   BASKET COMPARE — PROJECT PAGE
+   MATCHING THE OTHER CASE STUDIES
+========================================= */
+
+.basket-compare-page {
+    min-height: 100vh;
+    margin: 0;
+    background: #101210 !important;
+    color: #F2F1EC !important;
+    font-family: "DM Sans", sans-serif;
+}
+
+
+/* NAVIGATION */
+
+.basket-compare-page .navigation {
+    height: 90px;
+    padding: 0 7%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #000000 !important;
+    border-bottom: 1px solid #30332F;
+}
+
+.basket-compare-page .navigation .logo {
+    perspective: 1000px;
+}
+
+.basket-compare-page .navigation .logo img {
+    display: block;
+    width: 110px;
+    height: auto;
+    max-height: 75px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+    transform-style: preserve-3d;
+    transform-origin: center;
+    animation: basketLogoSpin 20s linear infinite;
+    backface-visibility: visible;
+}
+
+@keyframes basketLogoSpin {
+    from {
+        transform: rotateY(0deg);
+    }
+
+    to {
+        transform: rotateY(360deg);
+    }
+}
+
+.basket-compare-page .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.basket-compare-page .nav-links a {
+    color: #F2F1EC !important;
+    font-family: "DM Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.basket-compare-page .nav-links a:hover {
+    color: #A4AAA2 !important;
+}
+
+
+/* PROJECT INTRODUCTION */
+
+.ux-intro {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 7% 100px;
+    box-sizing: border-box;
+    background: #101210 !important;
+}
+
+.ux-topline {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 35px 0 28px;
+    border-bottom: 1px solid #30332F;
+    color: #929891;
+    font-family: "DM Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.ux-topline a {
+    color: #F2F1EC;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.ux-topline a:hover {
+    color: #A4AAA2;
+}
+
+.ux-heading {
+    max-width: 950px;
+    padding: 100px 0 75px;
+}
+
+.ux-eyebrow {
+    margin-bottom: 28px;
+    color: #A4AAA2;
+    font-family: "DM Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.ux-heading h1 {
+    margin: 0 0 35px;
+    color: #F2F1EC;
+    font-size: clamp(75px, 12vw, 160px);
+    font-weight: 600;
+    line-height: 0.9;
+    letter-spacing: -0.09em;
+}
+
+.ux-heading h1 span {
+    color: #F2F1EC;
+}
+
+.ux-subtitle {
+    margin: 0 0 20px;
+    color: #F2F1EC;
+    font-size: clamp(18px, 2vw, 25px);
+    font-weight: 400;
+}
+
+.ux-description {
+    max-width: 600px;
+    margin: 0;
+    color: #A4AAA2;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* PROJECT DETAILS */
+
+.ux-project-details {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+    padding: 25px 0 30px;
+    border-top: 1px solid #30332F;
+    border-bottom: 1px solid #30332F;
+}
+
+.ux-project-details span {
+    color: #858C85;
+    font-family: "DM Mono", monospace;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.ux-project-details p {
+    margin: 12px 0 0;
+    color: #F2F1EC;
+    font-size: 13px;
+}
+
+
+/* PROJECT PRESENTATION */
+
+.ux-presentation {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 7% 30px;
+    box-sizing: border-box;
+    background: #101210 !important;
+}
+
+.ux-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 20px;
+    padding-bottom: 18px;
+    margin-bottom: 55px;
+    border-bottom: 1px solid #30332F;
+}
+
+.ux-section-heading span {
+    color: #A4AAA2;
+    font-family: "DM Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.ux-section-heading h2 {
+    margin: 0;
+    color: #F2F1EC;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+
+/* PRESENTATION SLIDES */
+
+.ux-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 85px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.ux-slide {
+    width: 100%;
+    margin: 0;
+}
+
+.ux-slide img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    cursor: zoom-in;
+    transition: opacity 0.3s ease;
+}
+
+.ux-slide img:hover {
+    opacity: 0.88;
+}
+
+.ux-slide figcaption {
+    margin-top: 15px;
+    color: #858C85;
+    font-family: "DM Mono", monospace;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+
+/* THANK YOU SECTION */
+
+.basket-compare-page .case-end {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 120px 0 0;
+    padding: 85px 7% 100px;
+    background: #101210 !important;
+    border-top: 1px solid #30332F;
+    text-align: left;
+}
+
+.basket-compare-page .case-end .section-index {
+    margin: 0 0 28px;
+    color: #A4AAA2;
+    font-family: "DM Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.basket-compare-page .case-end h2 {
+    margin: 0 0 38px;
+    color: #F2F1EC;
+    font-size: clamp(65px, 11vw, 145px);
+    font-weight: 500;
+    line-height: 0.95;
+    letter-spacing: -0.085em;
+}
+
+.basket-compare-page .case-end h2 span {
+    color: #F2F1EC;
+}
+
+.basket-compare-page .case-end a {
+    display: inline-block;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #A4AAA2;
+    color: #F2F1EC;
+    font-family: "DM Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.basket-compare-page .case-end a:hover {
+    color: #A4AAA2;
+}
+
+
+/* FOOTER — THREE ITEMS IN ONE ROW */
+
+.basket-compare-page footer.case-footer {
+    position: relative !important;
+    clear: both;
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    gap: 20px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    margin: 0 !important;
+    padding: 28px 7% !important;
+    background: #000000 !important;
+    border-top: 1px solid #30332F !important;
+    color: #A4AAA2 !important;
+}
+
+.basket-compare-page footer.case-footer p,
+.basket-compare-page footer.case-footer a {
+    display: block !important;
+    flex: 0 1 auto !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #A4AAA2 !important;
+    font-family: "DM Mono", monospace !important;
+    font-size: 9px !important;
+    line-height: 1.6 !important;
+    letter-spacing: 0.7px !important;
+    white-space: nowrap;
+}
+
+.basket-compare-page footer.case-footer a {
+    text-decoration: none !important;
+    transition: color 0.3s ease;
+}
+
+.basket-compare-page footer.case-footer a:hover {
+    color: #F2F1EC !important;
+}
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .basket-compare-page .navigation {
+        padding: 0 6%;
+    }
+
+    .ux-intro,
+    .ux-presentation {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .ux-project-details {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: 30px;
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .basket-compare-page .navigation {
+        height: 75px;
+        padding: 0 6%;
+    }
+
+    .basket-compare-page .navigation .logo img {
+        width: 75px;
+    }
+
+    .basket-compare-page .nav-links {
+        gap: 18px;
+    }
+
+    .basket-compare-page .nav-links a {
+        font-size: 8px;
+    }
+
+    .ux-topline {
+        flex-direction: column;
+        align-items: flex-start;
+        font-size: 8px;
+    }
+
+    .ux-heading {
+        padding: 75px 0 60px;
+    }
+
+    .ux-heading h1 {
+        font-size: clamp(65px, 15vw, 100px);
+        letter-spacing: -0.07em;
+    }
+
+    .ux-project-details {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .ux-section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .ux-section-heading h2 {
+        font-size: 17px;
+    }
+
+    .ux-gallery {
+        gap: 45px;
+    }
+
+    .basket-compare-page .case-end {
+        margin-top: 75px;
+        padding: 65px 6% 75px;
+    }
+
+    .basket-compare-page footer.case-footer {
+        flex-direction: column !important;
+        flex-wrap: wrap !important;
+        align-items: flex-start !important;
+        padding: 25px 6% !important;
+    }
+
+    .basket-compare-page footer.case-footer p,
+    .basket-compare-page footer.case-footer a {
+        white-space: normal;
+    }
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .basket-compare-page .navigation .logo img {
+        animation: none;
+    }
+}
